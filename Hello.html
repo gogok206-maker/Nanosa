@@ -1,0 +1,196 @@
+<body style="background-color: rgb(190, 119, 207);">
+    <h1><br></h1>
+    <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>"Queen of December"</title>
+    <style>
+        body {
+            background-color: rgb(190, 119, 207); /* لون الخلفية البنفسجي */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* لتوسيط جميع المحتوى أفقياً */
+            min-height: 100vh;
+            margin: 0;
+            padding-top: 50px; /* لإعطاء مساحة من الأعلى */
+        }
+
+        /* تنسيقات الرسالة العاطفية الرئيسية (المربع الأحمر الداكن) */
+        .container {
+            background-color: #993366; /* لون خلفية أغمق للرسالة */
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 80%;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 50px; /* تباعد بين الرسالة والزر */
+        }
+
+        .greeting {
+            font-size: 32px;
+            font-weight: 900;
+            color: #FFD700; /* لون ذهبي للتهنئة */
+            margin-bottom: 15px;
+        }
+
+        .message-text {
+            font-size: 24px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .heart {
+            color: #FF0000; /* لون أحمر للقلوب */
+            margin: 0 5px;
+        }
+
+        /* تنسيقات الزر البرتقالي (الأغنية) */
+        .action-link {
+            text-decoration: none;
+            display: inline-block; /* لجعله يتصرف ككتلة يمكن توسيطها */
+            margin-top: 50px; /* مسافة للنزول تحت الرسالة */
+            /* ليس بحاجة لـ margin-left/right: auto لأن المحتوى كله مركّز بواسطة body */
+            text-align: center;
+        }
+
+        .action-button {
+            padding: 20px 50px; /* زيادة حجم الحشوة لتكبير الزر */
+            font-size: 24px; /* زيادة حجم الخط */
+            font-weight: bold;
+            color: white;
+            background-color: #FF4500; /* لون خلفية الزر البرتقالي */
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .action-button:hover {
+            background-color: #CC3700; /* تأثير عند مرور الماوس */
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+        <div class="greeting">
+            Happy birthday ya a7la NaNa x El doniaa 🎉
+        </div>
+        <div class="message-text">
+            <span class="heart">❤️🎂❤️</span> 
+            To the one who resembles my soul and carries the kindness of my heart. My dear aunt, your place in my heart is that of a mother. Your love is constant and unchanging, and your worth is ever-lasting. May God keep you as a source of warmth and tenderness 
+            <span class="heart">🥰.</span>
+        </div>
+    </div>
+    
+    <a href="https://youtu.be/wNut8QshEx0?si=6yUPT8B_SY353hof" target="_blank" class="action-link">
+        <button class="action-button">
+             🎵🎶 خشي برجلك اليمين يا دكتوره 
+        </button>
+    </a>
+
+</body>
+</html>
+        
+    </div>
+
+</body>
+</html>
+<html>
+<head>
+
+    </body>
+</html>
+</h1>
+</body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Big Slow Hearts Everywhere</title>
+<style>
+    body {
+        background-color: black;
+        overflow:auto;
+        margin: 0;
+    }
+
+    .heart {
+        position: absolute;
+        color: red;
+        font-size: 60px; /* القلوب أكبر */
+        opacity: 0;
+    }
+
+    @keyframes up {
+        0% {transform: translateY(120vh) scale(1); opacity:1;}
+        100% {transform: translateY(-30vh) scale(1.6); opacity:0;}
+    }
+
+    @keyframes down {
+        0% {transform: translateY(-30vh) scale(1); opacity:1;}
+        100% {transform: translateY(120vh) scale(1.6); opacity:0;}
+    }
+
+    @keyframes left {
+        0% {transform: translateX(120vw) scale(1); opacity:1;}
+        100% {transform: translateX(-30vw) scale(1.6); opacity:0;}
+    }
+
+    @keyframes right {
+        0% {transform: translateX(-30vw) scale(1); opacity:1;}
+        100% {transform: translateX(120vw) scale(1.6); opacity:0;}
+    }
+</style>
+</head>
+<body>
+
+<script>
+    function createHeart(direction) {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤";
+
+        // مدة أطول = سرعة أقل
+        heart.style.animationDuration = (Math.random() * 4 + 6) + "s";
+
+        if (direction === "up") {
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.bottom = "-20vh";
+            heart.style.animationName = "up";
+        }
+        else if (direction === "down") {
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.top = "-20vh";
+            heart.style.animationName = "down";
+        }
+        else if (direction === "left") {
+            heart.style.top = Math.random() * 100 + "vh";
+            heart.style.right = "-20vw";
+            heart.style.animationName = "left";
+        }
+        else if (direction === "right") {
+            heart.style.top = Math.random() * 100 + "vh";
+            heart.style.left = "-20vw";
+            heart.style.animationName = "right";
+        }
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 9000);
+    }
+
+    // عدد أكتر من القلوب
+    setInterval(() => createHeart("up"), 400);
+    setInterval(() => createHeart("down"), 440);
+    setInterval(() => createHeart("left"), 410);
+    setInterval(() => createHeart("right"), 450);
+</script>
+
+</body>
+</html>
+
